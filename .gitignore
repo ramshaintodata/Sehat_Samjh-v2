@@ -1,0 +1,21 @@
+# --- Python Basics ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment 
+venv/
+env/
+.env
+
+# --- Streamlit Secrets 
+.streamlit/secrets.toml
+.streamlit/
+
+# --- Generated Audio Files ---
+*.mp3
+
+# --- OS Junk ---
+.DS_Store
+
+.streamlit/

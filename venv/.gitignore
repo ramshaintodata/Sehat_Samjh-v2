@@ -1,9 +1,0 @@
-
-.streamlit/
-secrets.toml
-
-
-venv/
-__pycache__/
-.env
-*.mp3
